@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 730" width="1400" height="730" role="img" aria-label="my-auth is the one sign-in and token issuer. Vesper Cloud keeps the records. The owner's older clients, my-memos, my-moment and my-agent, reach the owner's workspace with personal tokens; the Vesper apps, my-workspace and MCP clients reach any user's own workspace with OAuth tokens. my-blog is the owner's alone.">
+  <defs>
+    <marker id="grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5E5D59"/>
+    </marker>
+    <marker id="clay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#D97757"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="730" rx="20" fill="#FAF9F5"/>
+  <text x="40" y="56" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#141413">vesper-shop</text>
+
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="84" font-size="14" fill="#5E5D59">my-auth is the one sign-in and token issuer; Vesper Cloud keeps the records.</text>
+
+    <rect x="40" y="110" width="1320" height="64" rx="12" fill="#FBEFE9" stroke="#D97757" stroke-width="1.5"/>
+    <text x="60" y="138" font-size="15" font-weight="600" fill="#141413">my-auth</text>
+    <text x="60" y="160" font-size="12" fill="#5E5D59">auth.yiming1234.cn · GitHub · Google · passkey · OAuth tokens bound to one resource · personal tokens (mat_) for Vesper</text>
+
+    <rect x="40" y="240" width="380" height="330" rx="16" fill="#FBF4F0" stroke="#EBD3C7"/>
+    <rect x="960" y="240" width="400" height="240" rx="16" fill="#F2F5EF" stroke="#D3DDCB"/>
+    <g font-size="11" letter-spacing="1.2">
+      <text x="60" y="262" fill="#B85F3F">OWNER · OLDER CLIENTS</text>
+      <text x="980" y="262" fill="#56684A">ANYONE · APPS</text>
+      <text x="40" y="600" fill="#87867F">NO SIGN-IN</text>
+    </g>
+
+    <g fill="#FFFFFF" stroke="#DEDCD1">
+      <rect x="60" y="276" width="340" height="72" rx="10"/>
+      <rect x="60" y="366" width="340" height="72" rx="10"/>
+      <rect x="60" y="456" width="340" height="72" rx="10"/>
+      <rect x="500" y="276" width="380" height="252" rx="12"/>
+      <rect x="980" y="276" width="360" height="56" rx="10"/>
+      <rect x="980" y="342" width="360" height="56" rx="10"/>
+      <rect x="980" y="408" width="360" height="56" rx="10"/>
+      <rect x="980" y="500" width="360" height="70" rx="10"/>
+      <rect x="40" y="612" width="305" height="44" rx="10"/>
+      <rect x="365" y="612" width="305" height="44" rx="10"/>
+      <rect x="690" y="612" width="305" height="44" rx="10"/>
+      <rect x="1015" y="612" width="345" height="44" rx="10"/>
+    </g>
+
+    <g font-size="14" font-weight="600" fill="#141413">
+      <text x="76" y="302">my-memos</text>
+      <text x="76" y="392">my-moment</text>
+      <text x="76" y="482">my-agent</text>
+      <text x="520" y="306" font-size="16">Vesper Cloud</text>
+      <text x="996" y="300">Vesper</text>
+      <text x="996" y="366">my-workspace</text>
+      <text x="996" y="432">MCP clients · CLI</text>
+      <text x="996" y="526">my-blog</text>
+      <text x="56" y="639">my-profile</text>
+      <text x="381" y="639">my-cv</text>
+      <text x="706" y="639">my-ui</text>
+      <text x="1031" y="639">my-design</text>
+    </g>
+
+    <g font-size="12" fill="#5E5D59">
+      <text x="76" y="322">memos.kawa.ee · short notes</text>
+      <text x="76" y="338">the owner signs in to write</text>
+      <text x="76" y="412">moment.kawa.ee · photos and places</text>
+      <text x="76" y="428">public photos only, no sign-in</text>
+      <text x="76" y="502">柒夜 · Telegram, Feishu, mail</text>
+      <text x="76" y="518">reads the owner's journal</text>
+
+      <text x="520" y="328">noted-this.date</text>
+      <text x="520" y="366">records for every my-auth account</text>
+      <text x="520" y="386">one workspace each, encrypted</text>
+      <text x="520" y="406">workspace keys wrapped by VESPER_KEK</text>
+      <text x="520" y="426">REST API · MCP</text>
+
+      <text x="1066" y="300">iPhone · iPad · Mac</text>
+      <text x="1110" y="366">desktop · Knowledge for the owner</text>
+      <text x="1130" y="432">Claude, ChatGPT, vesper</text>
+      <text x="996" y="548">blog.kawa.ee · articles in R2</text>
+
+      <text x="136" y="639">kawa.ee</text>
+      <text x="426" y="639">cv.yiming1234.cn</text>
+      <text x="747" y="639">ui.kawa.ee</text>
+      <text x="1106" y="639">design.kawa.ee</text>
+    </g>
+
+    <g font-size="9" font-weight="600" letter-spacing="0.5">
+      <rect x="1270" y="510" width="58" height="16" rx="8" fill="#FBEFE9" stroke="#D97757"/>
+      <text x="1299" y="521.5" text-anchor="middle" fill="#B85F3F">OWNER</text>
+      <rect x="810" y="290" width="58" height="16" rx="8" fill="#EEF2EA" stroke="#7D8F6E"/>
+      <text x="839" y="301.5" text-anchor="middle" fill="#56684A">ANYONE</text>
+    </g>
+
+    <g stroke="#D97757" stroke-width="1.6" fill="none" marker-end="url(#clay)">
+      <line x1="230" y1="174" x2="230" y2="274"/>
+      <line x1="690" y1="174" x2="690" y2="274"/>
+      <line x1="1160" y1="174" x2="1160" y2="238"/>
+      <polyline points="1360,142 1380,142 1380,535 1342,535"/>
+    </g>
+    <g font-size="11" fill="#B85F3F">
+      <text x="238" y="216">owner only</text>
+      <text x="698" y="216">sign-in</text>
+      <text x="1168" y="216">OAuth</text>
+    </g>
+
+    <g stroke="#5E5D59" stroke-width="1.4" fill="none" marker-end="url(#grey)">
+      <g stroke-dasharray="5 4">
+        <line x1="400" y1="320" x2="498" y2="320"/>
+        <line x1="400" y1="410" x2="498" y2="410"/>
+        <line x1="400" y1="500" x2="498" y2="500"/>
+      </g>
+      <line x1="980" y1="304" x2="882" y2="304"/>
+      <line x1="980" y1="370" x2="882" y2="370"/>
+      <line x1="980" y1="436" x2="882" y2="436"/>
+    </g>
+    <g font-size="10" fill="#5E5D59" text-anchor="middle">
+      <text x="449" y="313">entries</text>
+      <text x="449" y="403">photos:read</text>
+      <text x="449" y="493">entries:read</text>
+      <text x="931" y="297">own</text>
+      <text x="931" y="363">own</text>
+      <text x="931" y="429">own</text>
+    </g>
+
+    <text x="40" y="694" font-size="12" fill="#87867F">Orange: signs in through my-auth. Grey: calls Vesper Cloud, dashed with a personal token and its scopes, solid with an OAuth token for the caller's own workspace.</text>
+    <text x="40" y="712" font-size="12" fill="#87867F">OWNER: only the owner's account and data. ANYONE: every my-auth account, each in its own workspace. The rest need no sign-in.</text>
+  </g>
+</svg>
